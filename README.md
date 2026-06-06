@@ -134,7 +134,7 @@ The model includes measures for:
 ---
 
 ## Key Insight
-Forecast cash flow is under pressure from operating and statutory outflows, with payroll, VAT / tax, and supplier payments representing the largest forecast cash outflow categories. Despite periods of positive monthly cash movement, overall forecast net cash flow remains negative, resulting in a projected closing cash balance below the opening cash balance.
+Forecast cash flow is under pressure from operating and statutory outflows, with payroll, VAT / tax, and supplier payments representing the largest forecast cash outflow categories. Despite periods of positive monthly cash movement, overall projected net cash flow remains negative, resulting in a projected closing cash balance below the opening cash balance.
 
 ---
 
@@ -228,7 +228,7 @@ Accounting | Finance | Data Analytics
 
 Skills & Technologies:
 
-Power BI • DAX • Excel • Sage 50c • R • Python • ACCA
+Power BI • DAX • Excel • Sage 50c • SQL • Python • ACCA
 
 ---
 
