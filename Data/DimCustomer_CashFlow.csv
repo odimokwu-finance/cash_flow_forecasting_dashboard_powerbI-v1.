@@ -1,0 +1,101 @@
+CustomerID,CustomerName,Region,Segment
+CUST001,Alpha Enterprises 1,London,Enterprise
+CUST002,Apex Foods 2,London,Enterprise
+CUST003,Pioneer Services 3,Midlands,SME
+CUST004,Delta Logistics 4,Midlands,Public Sector
+CUST005,Summit Holdings 5,South East,SME
+CUST006,Nova Foods 6,Scotland,Enterprise
+CUST007,Beta Retail 7,Midlands,Public Sector
+CUST008,Orion Foods 8,London,SME
+CUST009,Delta Logistics 9,London,Enterprise
+CUST010,Nova Industries 10,Midlands,Enterprise
+CUST011,Alpha Enterprises 11,Midlands,Public Sector
+CUST012,Orion Holdings 12,Scotland,Public Sector
+CUST013,Pioneer Services 13,London,Enterprise
+CUST014,Pioneer Group 14,Scotland,Public Sector
+CUST015,Radiant Industries 15,Scotland,Public Sector
+CUST016,Nova Services 16,Scotland,SME
+CUST017,Delta Foods 17,North West,Public Sector
+CUST018,Apex Logistics 18,Midlands,Enterprise
+CUST019,Pioneer Group 19,London,Public Sector
+CUST020,Orion Group 20,Scotland,Enterprise
+CUST021,Alpha Holdings 21,Scotland,SME
+CUST022,Summit Retail 22,Midlands,SME
+CUST023,Nova Retail 23,Midlands,Enterprise
+CUST024,Vertex Industries 24,South East,SME
+CUST025,Pioneer Industries 25,North West,Enterprise
+CUST026,Alpha Retail 26,South East,Enterprise
+CUST027,Vertex Retail 27,Midlands,Enterprise
+CUST028,Apex Group 28,North West,SME
+CUST029,Beta Foods 29,Scotland,Enterprise
+CUST030,Beta Foods 30,North West,SME
+CUST031,Pioneer Group 31,London,Public Sector
+CUST032,Nova Retail 32,Midlands,Enterprise
+CUST033,Orion Retail 33,Scotland,Enterprise
+CUST034,Nova Services 34,London,Public Sector
+CUST035,Delta Group 35,London,Public Sector
+CUST036,Delta Services 36,South East,Public Sector
+CUST037,Beta Retail 37,Scotland,Enterprise
+CUST038,Pioneer Enterprises 38,South East,Public Sector
+CUST039,Apex Group 39,Midlands,SME
+CUST040,Pioneer Services 40,Scotland,SME
+CUST041,Delta Group 41,North West,SME
+CUST042,Delta Industries 42,London,Enterprise
+CUST043,Orion Industries 43,Midlands,Enterprise
+CUST044,Alpha Logistics 44,Scotland,Enterprise
+CUST045,Pioneer Logistics 45,Midlands,Public Sector
+CUST046,Beta Services 46,South East,Public Sector
+CUST047,Summit Foods 47,Midlands,Public Sector
+CUST048,Vertex Holdings 48,Midlands,Enterprise
+CUST049,Nova Retail 49,Scotland,SME
+CUST050,Vertex Holdings 50,London,SME
+CUST051,Apex Holdings 51,London,Public Sector
+CUST052,Summit Foods 52,Midlands,Public Sector
+CUST053,Pioneer Logistics 53,Scotland,SME
+CUST054,Orion Industries 54,North West,SME
+CUST055,Apex Industries 55,Midlands,Enterprise
+CUST056,Vertex Logistics 56,Scotland,Public Sector
+CUST057,Alpha Industries 57,Midlands,Public Sector
+CUST058,Radiant Foods 58,London,Enterprise
+CUST059,Orion Services 59,North West,Enterprise
+CUST060,Summit Holdings 60,North West,Enterprise
+CUST061,Vertex Logistics 61,North West,SME
+CUST062,Nova Group 62,Scotland,Enterprise
+CUST063,Delta Group 63,Midlands,SME
+CUST064,Apex Foods 64,Midlands,Public Sector
+CUST065,Radiant Services 65,London,Enterprise
+CUST066,Alpha Group 66,Midlands,SME
+CUST067,Orion Services 67,South East,Public Sector
+CUST068,Orion Enterprises 68,North West,Public Sector
+CUST069,Radiant Services 69,South East,Public Sector
+CUST070,Orion Enterprises 70,Midlands,SME
+CUST071,Delta Foods 71,London,Enterprise
+CUST072,Orion Logistics 72,North West,Public Sector
+CUST073,Alpha Industries 73,Scotland,SME
+CUST074,Summit Services 74,South East,Public Sector
+CUST075,Alpha Industries 75,Scotland,Public Sector
+CUST076,Apex Retail 76,Midlands,Public Sector
+CUST077,Nova Holdings 77,London,Enterprise
+CUST078,Apex Logistics 78,North West,Enterprise
+CUST079,Nova Retail 79,Scotland,SME
+CUST080,Orion Logistics 80,South East,SME
+CUST081,Apex Logistics 81,Scotland,SME
+CUST082,Apex Industries 82,North West,SME
+CUST083,Apex Foods 83,London,Enterprise
+CUST084,Radiant Enterprises 84,South East,Public Sector
+CUST085,Beta Group 85,North West,Enterprise
+CUST086,Beta Retail 86,Scotland,Enterprise
+CUST087,Nova Services 87,South East,Enterprise
+CUST088,Delta Holdings 88,South East,SME
+CUST089,Alpha Holdings 89,South East,SME
+CUST090,Nova Retail 90,London,Enterprise
+CUST091,Summit Retail 91,London,SME
+CUST092,Nova Enterprises 92,South East,Enterprise
+CUST093,Beta Enterprises 93,Midlands,SME
+CUST094,Pioneer Retail 94,Midlands,SME
+CUST095,Orion Holdings 95,North West,SME
+CUST096,Pioneer Group 96,North West,Public Sector
+CUST097,Vertex Group 97,London,Enterprise
+CUST098,Alpha Enterprises 98,South East,Enterprise
+CUST099,Beta Logistics 99,London,Enterprise
+CUST100,Summit Retail 100,North West,Public Sector

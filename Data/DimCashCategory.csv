@@ -1,0 +1,11 @@
+CategoryID,CategoryName,CategoryGroup,FlowType
+CAT001,Customer Receipts,Operating Inflow,Inflow
+CAT002,Supplier Payments,Operating Outflow,Outflow
+CAT003,Payroll,Operating Outflow,Outflow
+CAT004,VAT / Tax,Operating Outflow,Outflow
+CAT005,Rent & Utilities,Operating Outflow,Outflow
+CAT006,Loan Proceeds,Financing Inflow,Inflow
+CAT007,Loan Repayments,Financing Outflow,Outflow
+CAT008,Capital Expenditure,Investing Outflow,Outflow
+CAT009,Interest Received,Financing Inflow,Inflow
+CAT010,Interest Paid,Financing Outflow,Outflow

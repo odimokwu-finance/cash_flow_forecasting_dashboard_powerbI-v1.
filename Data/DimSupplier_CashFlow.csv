@@ -1,0 +1,81 @@
+SupplierID,SupplierName,Region,SupplierType
+SUP001,Summit Consulting 1,Midlands,Services
+SUP002,Blue Supplies 2,London,Goods
+SUP003,Summit Logistics 3,London,Services
+SUP004,Blue Energy 4,North West,Services
+SUP005,Vertex Energy 5,London,Services
+SUP006,Prime Consulting 6,London,Goods
+SUP007,Metro Energy 7,North West,Professional Fees
+SUP008,Sterling Logistics 8,North West,Goods
+SUP009,Green Energy 9,London,Professional Fees
+SUP010,Prime Energy 10,London,Utilities
+SUP011,Vertex Utilities 11,South East,Services
+SUP012,Sterling Utilities 12,North West,Utilities
+SUP013,Metro Supplies 13,London,Utilities
+SUP014,Summit Logistics 14,North West,Utilities
+SUP015,Sterling Utilities 15,London,Goods
+SUP016,Prime Supplies 16,South East,Utilities
+SUP017,Sterling Energy 17,Scotland,Goods
+SUP018,Crown Services 18,Scotland,Utilities
+SUP019,Summit Logistics 19,South East,Professional Fees
+SUP020,Green Wholesalers 20,Midlands,Utilities
+SUP021,Summit Logistics 21,London,Utilities
+SUP022,Green Logistics 22,Midlands,Goods
+SUP023,Blue Logistics 23,South East,Utilities
+SUP024,Vertex Utilities 24,London,Services
+SUP025,Blue Logistics 25,London,Services
+SUP026,Sterling Logistics 26,Midlands,Professional Fees
+SUP027,Vertex Consulting 27,Scotland,Services
+SUP028,Blue Supplies 28,Midlands,Goods
+SUP029,Metro Utilities 29,South East,Utilities
+SUP030,Metro Supplies 30,South East,Goods
+SUP031,Crown Supplies 31,London,Utilities
+SUP032,Green Consulting 32,Midlands,Services
+SUP033,Crown Services 33,London,Utilities
+SUP034,Prime Logistics 34,Scotland,Goods
+SUP035,Summit Consulting 35,Midlands,Professional Fees
+SUP036,Sterling Supplies 36,London,Goods
+SUP037,Prime Utilities 37,North West,Professional Fees
+SUP038,Summit Logistics 38,South East,Services
+SUP039,Blue Supplies 39,North West,Services
+SUP040,Sterling Supplies 40,North West,Services
+SUP041,Prime Energy 41,Scotland,Utilities
+SUP042,Blue Energy 42,North West,Utilities
+SUP043,Prime Utilities 43,London,Goods
+SUP044,Blue Consulting 44,Scotland,Goods
+SUP045,Sterling Consulting 45,Midlands,Utilities
+SUP046,Green Logistics 46,South East,Utilities
+SUP047,Crown Energy 47,North West,Services
+SUP048,Vertex Supplies 48,North West,Goods
+SUP049,Metro Energy 49,London,Services
+SUP050,Prime Services 50,Scotland,Services
+SUP051,Blue Wholesalers 51,North West,Utilities
+SUP052,Prime Utilities 52,South East,Goods
+SUP053,Vertex Supplies 53,Scotland,Utilities
+SUP054,Green Energy 54,London,Services
+SUP055,Prime Logistics 55,London,Professional Fees
+SUP056,Vertex Wholesalers 56,North West,Utilities
+SUP057,Metro Logistics 57,North West,Professional Fees
+SUP058,Prime Supplies 58,London,Services
+SUP059,Metro Logistics 59,South East,Utilities
+SUP060,Summit Wholesalers 60,North West,Utilities
+SUP061,Crown Services 61,South East,Goods
+SUP062,Green Wholesalers 62,Scotland,Services
+SUP063,Prime Services 63,South East,Professional Fees
+SUP064,Green Consulting 64,Midlands,Professional Fees
+SUP065,Summit Logistics 65,Midlands,Utilities
+SUP066,Sterling Energy 66,London,Utilities
+SUP067,Green Wholesalers 67,London,Professional Fees
+SUP068,Summit Utilities 68,North West,Services
+SUP069,Prime Logistics 69,Scotland,Goods
+SUP070,Sterling Wholesalers 70,North West,Services
+SUP071,Prime Utilities 71,North West,Services
+SUP072,Vertex Consulting 72,Midlands,Professional Fees
+SUP073,Crown Consulting 73,North West,Services
+SUP074,Sterling Supplies 74,London,Services
+SUP075,Summit Supplies 75,South East,Services
+SUP076,Metro Logistics 76,North West,Services
+SUP077,Sterling Wholesalers 77,South East,Professional Fees
+SUP078,Green Services 78,South East,Utilities
+SUP079,Summit Logistics 79,Scotland,Professional Fees
+SUP080,Sterling Supplies 80,North West,Professional Fees
